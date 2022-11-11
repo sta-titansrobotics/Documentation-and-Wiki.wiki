@@ -42,7 +42,7 @@
 
 **5. Images**
 
-6. **References/Links**
+**6. References/Links**
 * Similar to loadModelFromFile()
 
 ***
