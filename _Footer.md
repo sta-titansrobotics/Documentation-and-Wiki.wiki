@@ -1,1 +1,3 @@
-### Credits: Ryan F., Gregory L.
+### Credits: 
+* Ryan F. 
+* Gregory L.
