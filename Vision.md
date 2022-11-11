@@ -32,7 +32,7 @@
 **5. Images**
 
 **6. References/Links**
-*Similar to loadModelFromFile()
+* Similar to loadModelFromFile()
 
 ***
 
@@ -63,5 +63,5 @@
 **5. Images**
 
 **6. References/Links**
-*Similar to loadModelFromAsset()
+* Similar to loadModelFromAsset()
 
