@@ -5,11 +5,11 @@
 
 ## Tensorflow
 
-* **1. Information**
-* **2. Description**
-* **3. Additional Notes**
-* **4. Images**
-* **5. References/Links**
+**1. Information**
+**2. Description**
+**3. Additional Notes**
+**4. Images**
+**5. References/Links**
 
 ***
 
@@ -38,7 +38,7 @@
 
 **5. Images**
 
-**6. References/Links**
+6. **References/Links**
 * Similar to loadModelFromFile()
 
 ***
