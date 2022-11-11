@@ -1,2 +1,2 @@
 Welcome to the St. Augustine Robotics Documentation and Wiki!
-Over on the right hand side you'll notice
+* Over on the right-hand side, you'll notice a list of pages. These include documentation and other information organized in a fashion to help better understand some of the complicated code.
