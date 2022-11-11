@@ -1,5 +1,11 @@
 # Vision
+
+***
+
 ## Tensorflow
+
+***
+
 ### tfod.loadModelFromFile
 * tfod.loadModelFromFile(_TFOD Model file name_, _string array of labels);
 
@@ -9,3 +15,5 @@
 * Author: Gregory Lui
 * Contributor(s): Gregory Lui
 
+2. Description
+> Calls TensorFlow Object Detection Model from file stored locally on control hub/android studio.
